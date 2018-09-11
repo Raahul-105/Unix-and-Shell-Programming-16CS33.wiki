@@ -1,3 +1,3 @@
-**Explanation**:Under "nano" command, "m" option enable mouse support, if available for your system. When enabled, mouse clicks can be used to place the cursor, set the mark (with a double click), and execute shortcuts. The mouse will work in the X Window System, and on the console when gpm is running.
+**Explanation:**Under "nano" command, "m" option enable mouse support, if available for your system. When enabled, mouse clicks can be used to place the cursor, set the mark (with a double click), and execute shortcuts. The mouse will work in the X Window System, and on the console when gpm is running.
 
 **Command to be written:** nano file.txt -m
