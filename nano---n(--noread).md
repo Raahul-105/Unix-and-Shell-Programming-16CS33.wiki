@@ -6,5 +6,11 @@
 **Snap:**
 
 * After running the command :
+
 `Content`
-![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-naffff.PNG?raw=true)
+
+![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-naft.PNG?raw=true)
+
+`After using -n command option,only writing in it is allowed not the reading`
+
+![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-nread.PNG?raw=true)
