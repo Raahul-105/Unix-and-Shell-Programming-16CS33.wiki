@@ -10,4 +10,6 @@
 
 * After running the command:
 
+`Enables the use of the mouse`
+
 ![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-m2.PNG?raw=true)
