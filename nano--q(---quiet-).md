@@ -7,10 +7,7 @@
 
 * Before running the command :
 
-![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-qip.PNG?raw=true)
+
 
 * After running the command :
 
-`Content is shown but ignored`
-
-![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-qop.PNG?raw=true)
