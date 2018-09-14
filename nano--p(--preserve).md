@@ -12,6 +12,6 @@
 
 ![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-p02.PNG?raw=true)
 
-`After using ^Q command,the data which is stopped(preserved) will be visible`
+`After using ^Q command,the data which is stopped(preserved) will be started and will be visible on the editor`
 
 ![](https://github.com/Raahul-105/Unix-and-Shell-Programming-16CS33/blob/master/ant-p03.PNG?raw=true)
